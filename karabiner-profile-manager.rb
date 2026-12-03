@@ -5,20 +5,20 @@
 class KarabinerProfileManager < Formula
   desc "Automatic Karabiner-Elements profile switcher based on connected devices"
   homepage "https://github.com/yacchi/karabiner-profile-manager"
-  version "0.1.0"
+  version "0.2.0"
   depends_on :macos
 
   if Hardware::CPU.intel?
-    url "https://github.com/yacchi/karabiner-profile-manager/releases/download/v0.1.0/karabiner-profile-manager_0.1.0_darwin_amd64.tar.gz"
-    sha256 "33a56348c751badc7cc2fa1b333d30cc3f3aea1452bf0561b536675b03346557"
+    url "https://github.com/yacchi/karabiner-profile-manager/releases/download/v0.2.0/karabiner-profile-manager_0.2.0_darwin_amd64.tar.gz"
+    sha256 "72693098291f6458b3683ff5cd465fdfd3664164efea69eedfcd5ee0dcc256d5"
 
     define_method(:install) do
       bin.install "karabiner-profile-manager"
     end
   end
   if Hardware::CPU.arm?
-    url "https://github.com/yacchi/karabiner-profile-manager/releases/download/v0.1.0/karabiner-profile-manager_0.1.0_darwin_arm64.tar.gz"
-    sha256 "196a6bb2f52552dc17a68d3421ab526d434bef803ba41c68fefaf2605312c7e7"
+    url "https://github.com/yacchi/karabiner-profile-manager/releases/download/v0.2.0/karabiner-profile-manager_0.2.0_darwin_arm64.tar.gz"
+    sha256 "ff7e7e8d72847fc04ebad08444e26e6edc93aa2e0a194d787a0242f21612e05f"
 
     define_method(:install) do
       bin.install "karabiner-profile-manager"
