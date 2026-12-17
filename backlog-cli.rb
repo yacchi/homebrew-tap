@@ -5,20 +5,20 @@
 class BacklogCli < Formula
   desc "CLI for Backlog project management"
   homepage "https://github.com/yacchi/backlog-cli"
-  version "0.36.3"
+  version "0.37.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/yacchi/backlog-cli/releases/download/v0.36.3/backlog-cli_0.36.3_darwin_amd64.tar.gz"
-      sha256 "906ed1895c746c5bb47cbd2a190a89a448d4b42fb6da377a31e1391719ee9b1e"
+      url "https://github.com/yacchi/backlog-cli/releases/download/v0.37.0/backlog-cli_0.37.0_darwin_amd64.tar.gz"
+      sha256 "7f3c58e9896a85430046790321c01deba60db64e83319292a88b35350c1e72cb"
 
       define_method(:install) do
         bin.install "backlog"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/yacchi/backlog-cli/releases/download/v0.36.3/backlog-cli_0.36.3_darwin_arm64.tar.gz"
-      sha256 "4a6876c1924a6bcd9a6290166f54a82c6d147461535626c2cb9f9339efffc7ee"
+      url "https://github.com/yacchi/backlog-cli/releases/download/v0.37.0/backlog-cli_0.37.0_darwin_arm64.tar.gz"
+      sha256 "0a1dca8fb38eef7e214496eb7636121808fb40c0d33bb454842f107db0bcee92"
 
       define_method(:install) do
         bin.install "backlog"
@@ -28,15 +28,15 @@ class BacklogCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/yacchi/backlog-cli/releases/download/v0.36.3/backlog-cli_0.36.3_linux_amd64.tar.gz"
-      sha256 "39dc5aaea7c67bda24e108778b0b8db5a15dda0d3c15ab32496593dfcbd2a965"
+      url "https://github.com/yacchi/backlog-cli/releases/download/v0.37.0/backlog-cli_0.37.0_linux_amd64.tar.gz"
+      sha256 "c1b0240c2b704ded9dc82c8d7678dd61f509b98488e95b790b8bd0cf98866677"
       define_method(:install) do
         bin.install "backlog"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/yacchi/backlog-cli/releases/download/v0.36.3/backlog-cli_0.36.3_linux_arm64.tar.gz"
-      sha256 "91349f4107c64ddaa20362538b74333e7cf125fa696da9017327216cff158fc0"
+      url "https://github.com/yacchi/backlog-cli/releases/download/v0.37.0/backlog-cli_0.37.0_linux_arm64.tar.gz"
+      sha256 "d1a1fa7f2bf2ebb3d0a85e58fd9c6f8cf358f564c6989649e2f8a38015913419"
       define_method(:install) do
         bin.install "backlog"
       end
